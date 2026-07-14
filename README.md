@@ -59,7 +59,7 @@ Admin-Dashboard/
 1. Download or Clone this repository.
 
 ```
-git clone https://github.com/yourusername/admin-dashboard.git
+git clone https://github.com/nelsonmahesani4-pixel/Aptura_Tech_Intern_Frontend.git
 ```
 
 2. Open the project folder.
