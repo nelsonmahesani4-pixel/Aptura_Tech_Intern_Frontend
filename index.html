@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>APTURA</h2>
+            </div>
+            <ul>
+                <li class="active"><i class="fa-solid fa-house"></i> Dashboard</li>
+                <li><i class="fa-solid fa-chart-line"></i> Analytics</li>
+                <li><i class="fa-solid fa-users"></i> Users</li>
+                <li><i class="fa-solid fa-table"></i> Reports</li>
+                <li><i class="fa-solid fa-gear"></i> Settings</li>
+                <li><i class="fa-solid fa-right-from-bracket"></i> Logout</li>
+            </ul>
+
+        </aside>
+        <!-- Main -->
+        <main>
+            <!-- Navbar -->
+            <header>
+                <h1>Admin Dashboard</h1>
+                <div class="right">
+                    <button id="themeBtn">
+                        <i class="fa-solid fa-moon"></i>
+                       </button>
+                    <img src="https://i.pravatar.cc/50" alt="">
+                </div>
+            </header>
+            <!-- Cards -->
+            <section class="cards">
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <h1>12,540</h1>
+                </div>
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <h1>$35,500</h1>
+                </div>
+                <div class="card">
+                    <h3>Orders</h3>
+                    <h1>1,250</h1>
+                </div>
+                <div class="card">
+                    <h3>Growth</h3>
+                    <h1>+18%</h1>
+                </div>
+            </section>
+            <!-- Charts -->
+            <section class="charts">
+                <div class="chart-box">
+                    <canvas id="barChart"></canvas>
+                   </div>
+
+                <div class="chart-box">
+                    <canvas id="pieChart"></canvas>
+                </div>
+
+            </section>
+            <!-- Profile -->
+            <section class="profile">
+
+                <img src="./images/profile.png" alt="Error">
+                <div>
+                    <h2>Nelson Mahesani</h2>
+                    <p>Frontend Developer</p>
+                </div>
+            </section>
+
+            <!-- Table -->
+
+            <section class="table-box">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>01</td>
+                            <td>Ali</td>
+                            <td>ali@gmail.com</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>02</td>
+                            <td>Ahmed</td>
+                            <td>ahmed@gmail.com</td>
+                            <td>Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>03</td>
+                            <td>Sara</td>
+                            <td>sara@gmail.com</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>04</td>
+                            <td>John</td>
+                            <td>john@gmail.com</td>
+                            <td>Inactive</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js" type="module"></script>
+
+</body>
+
+</html>
