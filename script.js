@@ -15,7 +15,21 @@ themeBtn.addEventListener("click", () => {
     }
 
 });
+// hamburger Menu
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.querySelector(".sidebar");
 
+menuBtn.addEventListener("click",()=>{
+
+    sidebar.classList.toggle("show");
+
+});
+// side bar close when click outside
+document.addEventListener("click",(e)=>{
+    if(!sidebar.contains(e.target) && !menuBtn.contains(e.target)){
+        sidebar.classList.remove("show");
+    }
+});
 // Load Theme
 
 if(localStorage.getItem("theme")==="dark"){
